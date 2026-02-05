@@ -10,8 +10,7 @@ $builder = new DynamicRouteBuilder();
 $dynamicRoute = $builder->generateDynamicRoute(); 
 
 if (class_exists("App\\Controllers\\{$dynamicRoute['className']}")){
-    $class = new("App\\Controllers\\{$dynamicRoute['className']}");
-    
+    $class = new("App\\Controllers\\{$dynamicRoute['className']}");    
 }else{
     // force PHP to 404 if class does not exist
     

@@ -1,6 +1,24 @@
-# TinyMVC
+# TinyMVC v2
 
 A lightweight, zero-dependency PHP micro-framework, modernized for PHP 8+. TinyMVC is designed to quickly bootstrap web applications with a simple, intuitive, and secure structure. It retains its original simplicity while adopting modern PHP features and best practices.
+
+This version supports dynamic routing
+
+### What was added?
+
+    src/routes.php 
+                                                                          # @params Array         # @params Array
+    <Class/Method>" => [<CONTROLLER_CLASS:class>, "<METHOD>", '<LAYOUT>', '<URL_GET_PARAMTERS>', '<URL_PATH_PARAMETER>'] 
+    
+    This is how it should look like anatomically:  
+    
+    For URL with ? GET PARAMATER (i.e home/test?parameter_get=some_value)
+        "home/test" => [HomeController:class, "test", "main", ["parameter_get"=> "some_value"], null]
+        
+    For URL with PATH PARAMTER (i.e home/test/9452/abc) 
+        "home/test" => [HomeController:class, "test", "main", null, [0=>9452, 1=> abc]
+
+
 
 ## Features
 
