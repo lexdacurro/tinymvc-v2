@@ -31,7 +31,7 @@ class HomeController extends Controller
 
     public function index(): void
     {
-        $layout = $this->actions[2];
+        $layout = $this->actions['layout'];
       
         $data['title'] = 'Welcome to TinyMVC';
         $data['msg'] = "A lightweight PHP framework for modern web development.";
